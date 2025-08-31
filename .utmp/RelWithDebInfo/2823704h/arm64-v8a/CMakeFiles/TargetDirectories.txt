@@ -1,0 +1,5 @@
+D:/vr/VRsusu2/VRsusu2/.utmp/RelWithDebInfo/2823704h/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/vr/VRsusu2/VRsusu2/.utmp/RelWithDebInfo/2823704h/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/vr/VRsusu2/VRsusu2/.utmp/RelWithDebInfo/2823704h/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/vr/VRsusu2/VRsusu2/.utmp/RelWithDebInfo/2823704h/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/vr/VRsusu2/VRsusu2/.utmp/RelWithDebInfo/2823704h/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+D:\Kumpulan proyek 2025\vr innoworks\VRsusu2\VRsusu2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\Kumpulan proyek 2025\vr innoworks\VRsusu2\VRsusu2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|d:\\kumpulan proyek 2025\\vr innoworks\\vrsusu2\\vrsusu2\\assets\\firecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|solutionrelative:assets\\firecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|d:\\kumpulan proyek 2025\\vr innoworks\\vrsusu2\\vrsusu2\\assets\\particlecollisionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|solutionrelative:assets\\particlecollisionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\assets\\firemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|solutionrelative:assets\\firemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\assets\\maingame\\script\\sceneloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|solutionrelative:assets\\maingame\\script\\sceneloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\assets\\maingame\\model\\mesin2\\shader material\\liquidflowurp.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|solutionrelative:assets\\maingame\\model\\mesin2\\shader material\\liquidflowurp.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\assets\\simulasimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|solutionrelative:assets\\simulasimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\assets\\maingame\\script\\sesi1_manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F077DA6-8D0F-48CE-2FF9-DE1EC5BD5288}|Assembly-CSharp.csproj|solutionrelative:assets\\maingame\\script\\sesi1_manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FireController.cs",
+              "DocumentMoniker": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\FireController.cs",
+              "RelativeDocumentMoniker": "Assets\\FireController.cs",
+              "ToolTip": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\FireController.cs",
+              "RelativeToolTip": "Assets\\FireController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAADwv1cAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T09:14:41.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParticleCollisionHandler.cs",
+              "DocumentMoniker": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\ParticleCollisionHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\ParticleCollisionHandler.cs",
+              "ToolTip": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\ParticleCollisionHandler.cs",
+              "RelativeToolTip": "Assets\\ParticleCollisionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:37:02.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FireManager.cs",
+              "DocumentMoniker": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\FireManager.cs",
+              "RelativeDocumentMoniker": "Assets\\FireManager.cs",
+              "ToolTip": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\FireManager.cs",
+              "RelativeToolTip": "Assets\\FireManager.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv1IAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:30:42.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SceneLoader.cs",
+              "DocumentMoniker": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\MainGame\\script\\SceneLoader.cs",
+              "RelativeDocumentMoniker": "Assets\\MainGame\\script\\SceneLoader.cs",
+              "ToolTip": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\MainGame\\script\\SceneLoader.cs",
+              "RelativeToolTip": "Assets\\MainGame\\script\\SceneLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:23:53.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LiquidFlowURP.shader",
+              "DocumentMoniker": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\MainGame\\model\\mesin2\\Shader Material\\LiquidFlowURP.shader",
+              "RelativeDocumentMoniker": "Assets\\MainGame\\model\\mesin2\\Shader Material\\LiquidFlowURP.shader",
+              "ToolTip": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\MainGame\\model\\mesin2\\Shader Material\\LiquidFlowURP.shader",
+              "RelativeToolTip": "Assets\\MainGame\\model\\mesin2\\Shader Material\\LiquidFlowURP.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-08-27T11:40:54.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SimulasiManager.cs",
+              "DocumentMoniker": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\SimulasiManager.cs",
+              "RelativeDocumentMoniker": "Assets\\SimulasiManager.cs",
+              "ToolTip": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\SimulasiManager.cs",
+              "RelativeToolTip": "Assets\\SimulasiManager.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwKwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:46:33.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Sesi1_Manager.cs",
+              "DocumentMoniker": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\MainGame\\script\\Sesi1_Manager.cs",
+              "RelativeDocumentMoniker": "Assets\\MainGame\\script\\Sesi1_Manager.cs",
+              "ToolTip": "D:\\Kumpulan proyek 2025\\vr innoworks\\VRsusu2\\VRsusu2\\Assets\\MainGame\\script\\Sesi1_Manager.cs",
+              "RelativeToolTip": "Assets\\MainGame\\script\\Sesi1_Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:09:46.727Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
